@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación de la Propuesta Pedagógica Intercultural</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        unad: {
+                            blue: '#002E5D',
+                            yellow: '#F3B004',
+                            light: '#F8FAFC',
+                        },
+                        heritage: {
+                            terracotta: '#C85A32',
+                            sage: '#5F7D73',
+                            ochre: '#D97706',
+                            forest: '#1E3F20'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 font-sans min-h-screen flex flex-col selection:bg-unad-yellow selection:text-unad-blue">
+
+    <!-- TOP HEADER / UNIVERSIDAD BRAND -->
+    <header class="bg-gradient-to-r from-unad-blue to-slate-900 text-white py-3 px-6 shadow-md border-b-4 border-unad-yellow">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <div class="bg-white p-1.5 rounded-lg shadow-sm">
+                    <!-- UNAD Logo Simulation -->
+                    <span class="text-unad-blue font-extrabold text-lg tracking-wider">U<span class="text-unad-yellow">N</span>AD</span>
+                </div>
+                <div class="text-xs sm:text-sm border-l border-slate-600 pl-3">
+                    <p class="font-semibold text-slate-200">Universidad Nacional Abierta y a Distancia</p>
+                    <p class="text-slate-400">Licenciatura en Pedagogía Infantil</p>
+                </div>
+            </div>
+            <div class="text-center sm:text-right">
+                <span class="bg-unad-yellow/20 text-unad-yellow border border-unad-yellow/30 text-xs px-2.5 py-1 rounded-full font-semibold">
+                    Multiculturalidad e Interculturalidad
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative bg-gradient-to-b from-slate-900 to-slate-800 text-white overflow-hidden py-12 md:py-20 px-6">
+        <!-- Abstract background elements to invoke indigenous & intercultural identity patterns -->
+        <div class="absolute inset-0 opacity-10 flex flex-wrap justify-around items-center pointer-events-none">
+            <div class="w-96 h-96 border-[16px] border-unad-yellow rounded-full transform rotate-45"></div>
+            <div class="w-80 h-80 border-[8px] border-heritage-terracotta rounded-none transform rotate-12"></div>
+            <div class="w-[500px] h-[500px] border-[2px] border-dashed border-white rounded-full"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <p class="text-unad-yellow font-bold uppercase tracking-widest text-xs sm:text-sm mb-3">Etapa 4: Evaluación de la propuesta</p>
+            <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                Propuesta Pedagógica Intercultural
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 font-light leading-relaxed">
+                Fortaleciendo los lazos afectivos y académicos entre la escuela y la familia desde la inclusión, la diversidad y el diálogo de saberes.
+            </p>
+
+            <!-- Metadatos / Presentadores -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8 pt-8 border-t border-slate-700/60 max-w-3xl mx-auto text-sm">
+                <div class="bg-slate-800/50 p-4 rounded-xl border border-slate-700/40 text-left">
+                    <p class="text-xs text-slate-400 font-semibold uppercase mb-2">Presentado por:</p>
+                    <div class="space-y-1">
+                        <p class="text-white font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-graduation-cap text-unad-yellow text-xs"></i> Dayana Sepúlveda Hernández
+                        </p>
+                        <p class="text-white font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-graduation-cap text-unad-yellow text-xs"></i> Luz Dary Basto Tumbo
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-3 pt-2 border-t border-slate-700/50">Grupo: 551072_16</p>
+                </div>
+
+                <div class="bg-slate-800/50 p-4 rounded-xl border border-slate-700/40 text-left flex flex-col justify-between">
+                    <div>
+                        <p class="text-xs text-slate-400 font-semibold uppercase mb-2">Presentado a:</p>
+                        <p class="text-white font-medium flex items-center gap-2">
+                            <i class="fa-solid fa-user-tie text-unad-yellow text-xs"></i> Paulo Emilio Ortega Landázuri
+                        </p>
+                    </div>
+                    <div class="text-xs text-slate-400 mt-3 pt-2 border-t border-slate-700/50 flex justify-between items-center">
+                        <span>Pitalito, Huila / Páez, Cauca</span>
+                        <span class="font-bold text-slate-300">Mayo, 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE DASHBOARD MAIN CONTAINER -->
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 py-10">
+        
+        <!-- INTUITIVE INTERACTIVE NAVIGATION CARD -->
+        <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-slate-100 flex flex-col lg:flex-row min-h-[600px]">
+            
+            <!-- Sidebar Navigation -->
+            <div class="bg-slate-950 text-slate-200 lg:w-1/4 p-6 border-r border-slate-800 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-6 px-3">Estructura del Proyecto</h3>
+                    <nav class="space-y-2" id="project-nav">
+                        <button onclick="switchTab('introduccion')" id="btn-introduccion" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 bg-unad-blue text-white shadow-md font-medium">
+                            <i class="fa-solid fa-book-open text-unad-yellow"></i>
+                            <span>Introducción</span>
+                        </button>
+                        <button onclick="switchTab('contexto')" id="btn-contexto" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-400 hover:text-white hover:bg-slate-900 font-medium">
+                            <i class="fa-solid fa-earth-americas"></i>
+                            <span>Contexto Sociocultural</span>
+                        </button>
+                        <button onclick="switchTab('evaluacion')" id="btn-evaluacion" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-400 hover:text-white hover:bg-slate-900 font-medium">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Impacto de Acciones</span>
+                        </button>
+                        <button onclick="switchTab('ods')" id="btn-ods" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-400 hover:text-white hover:bg-slate-900 font-medium">
+                            <i class="fa-solid fa-seedling"></i>
+                            <span>Relación con ODS</span>
+                        </button>
+                        <button onclick="switchTab('termometro')" id="btn-termometro" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-400 hover:text-white hover:bg-slate-900 font-medium relative overflow-hidden">
+                            <i class="fa-solid fa-heart-circle-check text-heritage-terracotta"></i>
+                            <span class="font-bold">Termómetro Escolar</span>
+                            <span class="absolute right-2 top-2 bg-heritage-terracotta text-white text-[9px] px-1.5 py-0.5 rounded-full uppercase font-black animate-pulse">Test</span>
+                        </button>
+                        <button onclick="switchTab('conclusiones')" id="btn-conclusiones" class="tab-btn w-full text-left px-4 py-3 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-400 hover:text-white hover:bg-slate-900 font-medium">
+                            <i class="fa-solid fa-square-poll-vertical"></i>
+                            <span>Conclusiones</span>
+                        </button>
+                    </nav>
+                </div>
+                
+                <div class="mt-8 pt-6 border-t border-slate-900">
+                    <button onclick="switchTab('bibliografia')" id="btn-bibliografia" class="tab-btn w-full text-left px-4 py-2.5 rounded-xl transition-all duration-300 flex items-center gap-3 text-slate-500 hover:text-slate-300 text-sm">
+                        <i class="fa-solid fa-bookmark"></i>
+                        <span>Bibliografía</span>
+                    </button>
+                    <p class="text-[11px] text-slate-600 mt-4 text-center">UNAD © 2026 - Licenciatura en Pedagogía Infantil</p>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="flex-grow p-6 sm:p-10 bg-[#FAFCFF] min-h-[500px]">
+                
+                <!-- TAB: INTRODUCCION -->
+                <div id="tab-introduccion" class="tab-content block space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Punto de Partida</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Introducción</h2>
+                        </div>
+                        <i class="fa-solid fa-book-open text-slate-300 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        En los entornos escolares de la <strong class="text-unad-blue">Institución Educativa Agroambiental La Ceja</strong> (Páez, Cauca) y del <strong class="text-unad-blue">Colegio Valle de Laboyos</strong> (Pitalito, Huila), se han identificado dinámicas complejas en relación con la participación familiar en el desarrollo escolar.
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
+                        <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-amber-500 hover:shadow-md transition-shadow">
+                            <div class="w-10 h-10 rounded-lg bg-amber-50 flex items-center justify-center text-amber-600 mb-3">
+                                <i class="fa-solid fa-hourglass-half text-lg"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-800 mb-2">Jornadas Extensas</h4>
+                            <p class="text-xs text-slate-500">Dificultad de horarios laborales y extensas jornadas agrarias de los padres.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-heritage-terracotta hover:shadow-md transition-shadow">
+                            <div class="w-10 h-10 rounded-lg bg-red-50 flex items-center justify-center text-heritage-terracotta mb-3">
+                                <i class="fa-solid fa-wallet text-lg"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-800 mb-2">Presión Económica</h4>
+                            <p class="text-xs text-slate-500">Brechas económicas rurales que limitan el acceso y movilidad a actividades escolares.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-xl shadow-sm border-l-4 border-heritage-sage hover:shadow-md transition-shadow">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 flex items-center justify-center text-heritage-sage mb-3">
+                                <i class="fa-solid fa-user-minus text-lg"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-800 mb-2">Baja Escolaridad</h4>
+                            <p class="text-xs text-slate-500">Inseguridad o temor de algunos cuidadores para apoyar los procesos académicos.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-unad-blue/5 p-6 rounded-2xl border border-unad-blue/10 flex flex-col md:flex-row gap-5 items-start">
+                        <span class="bg-unad-blue text-unad-yellow p-3 rounded-xl text-xl shrink-0">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </span>
+                        <div>
+                            <h4 class="font-bold text-unad-blue text-lg mb-1">Propósito del Análisis</h4>
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                Este trabajo busca analizar las dinámicas socioculturales presentes en ambas instituciones, reconocer las tensiones y necesidades de la comunidad educativa y proponer acciones pedagógicas interculturales que permitan fortalecer su vínculo afectivo entre escuela y familia desde una mirada más inclusiva y participativa.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: CONTEXTO -->
+                <div id="tab-contexto" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Realidad de los Territorios</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Análisis del Contexto Sociocultural</h2>
+                        </div>
+                        <i class="fa-solid fa-earth-americas text-slate-300 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <!-- Interactive Selector for Institutions -->
+                    <div class="bg-white p-2.5 rounded-xl border border-slate-200 inline-flex w-full mb-4">
+                        <button onclick="toggleContext('context-territory')" id="btn-context-territory" class="context-sub-btn flex-1 py-2 text-center font-bold text-sm rounded-lg bg-heritage-terracotta text-white transition-all">
+                            <i class="fa-solid fa-map-location-dot mr-1"></i> Territorios e Instituciones
+                        </button>
+                        <button onclick="toggleContext('context-actors')" id="btn-context-actors" class="context-sub-btn flex-1 py-2 text-center font-bold text-sm rounded-lg text-slate-600 hover:bg-slate-50 transition-all">
+                            <i class="fa-solid fa-users mr-1"></i> Actores de la Problemática
+                        </button>
+                    </div>
+
+                    <!-- Context: Territory Sub-Tab -->
+                    <div id="sub-context-territory" class="space-y-6">
+                        <p class="text-slate-600 text-base leading-relaxed">
+                            Las dos comunidades educativas se ubican en regiones colombianas con una profunda herencia sociocultural y agraria, reflejando tanto la riqueza colectiva como las barreras socioeconómicas.
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Card Institution 1 -->
+                            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-heritage-terracotta/40 transition-all">
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="bg-[#FFEFEA] text-heritage-terracotta text-xs font-black uppercase px-2.5 py-1 rounded-full">Cauca</span>
+                                    <i class="fa-solid fa-tree text-heritage-sage text-lg"></i>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">I. E. Agroambiental La Ceja</h3>
+                                <p class="text-xs text-slate-400 mb-4">Páez, Cauca</p>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    En este contexto, convergen dinámicas indígenas, campesinas y ambientales. El rol de la comunidad y la tierra es vital. La educación dialoga directamente con saberes ancestrales, pero las barreras geográficas y de conectividad impactan el día a día.
+                                </p>
+                            </div>
+
+                            <!-- Card Institution 2 -->
+                            <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-unad-blue/40 transition-all">
+                                <div class="flex items-center justify-between mb-4">
+                                    <span class="bg-[#E6F0FF] text-unad-blue text-xs font-black uppercase px-2.5 py-1 rounded-full">Huila</span>
+                                    <i class="fa-solid fa-mountain text-unad-blue text-lg"></i>
+                                </div>
+                                <h3 class="font-serif text-xl font-bold text-slate-900 mb-2">Colegio Valle de Laboyos</h3>
+                                <p class="text-xs text-slate-400 mb-4">Pitalito, Huila</p>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Ubicado en el epicentro cafetero del sur colombiano. Las familias viven de la producción agrícola, lo cual marca los picos de asistencia y vinculación a las aulas según las temporadas de cosecha del café.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Context: Actors Sub-Tab (Initially Hidden) -->
+                    <div id="sub-context-actors" class="hidden space-y-6">
+                        <p class="text-slate-600 text-sm">
+                            Haga clic sobre cada actor para explorar de qué manera perciben y viven las tensiones de la baja participación familiar:
+                        </p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <!-- Estudiantes -->
+                            <div onclick="showActorAlert('estudiantes')" class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm cursor-pointer hover:border-heritage-terracotta hover:shadow-md transition-all group">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-orange-50 text-heritage-terracotta rounded-full flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-child"></i>
+                                    </div>
+                                    <h4 class="font-bold text-slate-900 group-hover:text-heritage-terracotta">Estudiantes</h4>
+                                </div>
+                                <p class="text-xs text-slate-500 line-clamp-3">Sienten las principales consecuencias. Presentan inseguridad y desmotivación académica por la falta de un acompañamiento constante en el hogar.</p>
+                                <span class="text-xs text-heritage-terracotta font-semibold mt-3 block group-hover:underline">Leer perspectiva <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i></span>
+                            </div>
+
+                            <!-- Familias -->
+                            <div onclick="showActorAlert('familias')" class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm cursor-pointer hover:border-heritage-sage hover:shadow-md transition-all group">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-emerald-50 text-heritage-sage rounded-full flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-people-roof"></i>
+                                    </div>
+                                    <h4 class="font-bold text-slate-900 group-hover:text-heritage-sage">Familias</h4>
+                                </div>
+                                <p class="text-xs text-slate-500 line-clamp-3">Enfrentan dinámicas laborales intensas y barreras educativas previas que les generan temor para guiar a los niños en casa.</p>
+                                <span class="text-xs text-heritage-sage font-semibold mt-3 block group-hover:underline">Leer perspectiva <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i></span>
+                            </div>
+
+                            <!-- Mirada Intercultural -->
+                            <div onclick="showActorAlert('intercultural')" class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm cursor-pointer hover:border-unad-blue hover:shadow-md transition-all group">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-10 h-10 bg-blue-50 text-unad-blue rounded-full flex items-center justify-center font-bold">
+                                        <i class="fa-solid fa-handshake-angle"></i>
+                                    </div>
+                                    <h4 class="font-bold text-slate-900 group-hover:text-unad-blue">Escuela Intercultural</h4>
+                                </div>
+                                <p class="text-xs text-slate-500 line-clamp-3">Demanda relaciones más humanas y comprensivas, donde la diversidad sea una fortaleza pedagógica y de valor comunitario.</p>
+                                <span class="text-xs text-unad-blue font-semibold mt-3 block group-hover:underline">Leer perspectiva <i class="fa-solid fa-arrow-right text-[10px] ml-1"></i></span>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Display area for actor explanation -->
+                        <div id="actor-detail-box" class="hidden p-5 bg-slate-50 border border-slate-200 rounded-2xl transition-all duration-300">
+                            <h5 class="font-bold text-slate-900 text-base mb-1" id="actor-title">Título del Actor</h5>
+                            <p class="text-slate-600 text-sm leading-relaxed" id="actor-desc">Descripción del actor...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: EVALUACION / IMPACTO -->
+                <div id="tab-evaluacion" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Resultados Esperados</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Evaluación de Impacto</h2>
+                        </div>
+                        <i class="fa-solid fa-chart-line text-slate-300 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        Las acciones planteadas van encaminadas a crear una sinergia transformadora entre la escuela y el hogar. Explore las dimensiones y las estrategias planteadas en la propuesta:
+                    </p>
+
+                    <!-- Interactive Impact Cards -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-4">
+                        <div class="bg-gradient-to-br from-white to-[#F9FBFC] p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-8 h-8 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center font-bold text-sm">
+                                        01
+                                    </div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Ámbito Educativo</h3>
+                                </div>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Contribución al mejoramiento del acompañamiento escolar en casa. Al brindar metodologías flexibles, se fortalecen hábitos de estudio y se potencia el interés genuino de los niños por aprender.
+                                </p>
+                            </div>
+                            <div class="border-t border-slate-100 pt-3">
+                                <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest bg-indigo-50 px-2 py-1 rounded">Hábitos & Acompañamiento</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-white to-[#FAFDF9] p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-sm">
+                                        02
+                                    </div>
+                                    <h3 class="font-bold text-slate-900 text-lg">Ámbito Social</h3>
+                                </div>
+                                <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                                    Disminuye drásticamente las barreras de comunicación. Fortalece el sentido de pertenencia territorial e institucional, logrando una cohesión participativa de gran valor comunitario.
+                                </p>
+                            </div>
+                            <div class="border-t border-slate-100 pt-3">
+                                <span class="text-xs font-bold text-emerald-600 uppercase tracking-widest bg-emerald-50 px-2 py-1 rounded">Convivencia & Pertenencia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Strategies Checklist / Showcase -->
+                    <div class="bg-slate-900 text-white p-6 rounded-2xl my-6 relative overflow-hidden">
+                        <div class="absolute right-0 top-0 opacity-10 transform translate-x-12 -translate-y-12">
+                            <i class="fa-solid fa-shapes text-[120px]"></i>
+                        </div>
+                        <h4 class="font-serif text-xl font-bold mb-4 text-unad-yellow">Estrategias Pedagógicas Centrales</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                            <div class="flex items-center gap-3 bg-slate-800/80 p-3 rounded-xl border border-slate-700/50">
+                                <i class="fa-solid fa-comments text-amber-500 text-lg"></i>
+                                <span>Círculos de palabra (diálogo abierto)</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-slate-800/80 p-3 rounded-xl border border-slate-700/50">
+                                <i class="fa-solid fa-puzzle-piece text-amber-500 text-lg"></i>
+                                <span>Juegos tradicionales de cada territorio</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-slate-800/80 p-3 rounded-xl border border-slate-700/50">
+                                <i class="fa-solid fa-people-group text-amber-500 text-lg"></i>
+                                <span>Talleres pedagógicos vivenciales</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-slate-800/80 p-3 rounded-xl border border-slate-700/50">
+                                <i class="fa-solid fa-paper-plane text-amber-500 text-lg"></i>
+                                <span>Estrategias flexibles de comunicación</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: ODS -->
+                <div id="tab-ods" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Vinculación Global</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Objetivos de Desarrollo Sostenible (ODS)</h2>
+                        </div>
+                        <i class="fa-solid fa-seedling text-emerald-600 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        La propuesta no es una acción aislada, responde de forma estructurada a metas globales que garantizan el bienestar social e inclusivo de las infancias:
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                        <!-- ODS 4 Card -->
+                        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-all">
+                            <div class="bg-[#C72130] p-4 text-white flex items-center justify-between">
+                                <span class="font-bold uppercase tracking-wider text-xs">Objetivo de Desarrollo 4</span>
+                                <span class="text-2xl font-black">4</span>
+                            </div>
+                            <div class="p-6 flex-grow">
+                                <div class="flex items-center gap-3 mb-3 text-[#C72130]">
+                                    <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                                    <h3 class="font-bold text-slate-900 text-lg">Educación de Calidad</h3>
+                                </div>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Fortalece sus conocimientos mediante la participación de cada estudiante, familias y la construcción de ambientes educativos y motivadores basados en el respeto mutuo.
+                                </p>
+                            </div>
+                            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100">
+                                <span class="text-xs text-[#C72130] font-bold"><i class="fa-solid fa-circle-check mr-1"></i> Inclusión & Equidad</span>
+                            </div>
+                        </div>
+
+                        <!-- ODS 16 Card -->
+                        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between hover:shadow-md transition-all">
+                            <div class="bg-[#00558A] p-4 text-white flex items-center justify-between">
+                                <span class="font-bold uppercase tracking-wider text-xs">Objetivo de Desarrollo 16</span>
+                                <span class="text-2xl font-black">16</span>
+                            </div>
+                            <div class="p-6 flex-grow">
+                                <div class="flex items-center gap-3 mb-3 text-[#00558A]">
+                                    <i class="fa-solid fa-dove text-2xl"></i>
+                                    <h3 class="font-bold text-slate-900 text-lg">Paz, Justicia e Inst. Sólidas</h3>
+                                </div>
+                                <p class="text-slate-600 text-sm leading-relaxed">
+                                    Promueve de manera directa la convivencia pacífica, la resolución de conflictos a través del diálogo horizontal y el fortalecimiento de relaciones democráticas dentro de la escuela.
+                                </p>
+                            </div>
+                            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100">
+                                <span class="text-xs text-[#00558A] font-bold"><i class="fa-solid fa-circle-check mr-1"></i> Diálogo Democrático</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: TERMOMETRO ESCOLAR (INTERACTIVE SELF-DIAGNOSTIC) -->
+                <div id="tab-termometro" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Herramienta Interactiva</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Termómetro de Integración Intercultural</h2>
+                        </div>
+                        <i class="fa-solid fa-heart-circle-check text-heritage-terracotta text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <p class="text-slate-600 text-sm">
+                        Responda las siguientes preguntas basadas en la realidad de su institución educativa o de las estudiadas para evaluar el nivel actual de integración familiar con enfoque intercultural.
+                    </p>
+
+                    <!-- Quiz Form -->
+                    <div id="quiz-container" class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                        
+                        <!-- Question 1 -->
+                        <div>
+                            <p class="font-semibold text-slate-800 text-sm mb-3">1. ¿Con qué frecuencia se realizan diálogos o círculos de palabra respetando los saberes tradicionales de los padres?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q1" value="1" class="accent-heritage-terracotta text-xs" checked>
+                                    <span>Rara vez o Nunca</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q1" value="2" class="accent-heritage-terracotta text-xs">
+                                    <span>Ocasionalmente</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q1" value="3" class="accent-heritage-terracotta text-xs">
+                                    <span>Frecuentemente</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 2 -->
+                        <div>
+                            <p class="font-semibold text-slate-800 text-sm mb-3">2. ¿Existen alternativas de comunicación flexibles acordes con el nivel educativo y jornadas de trabajo de las familias?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q2" value="1" class="accent-heritage-terracotta text-xs" checked>
+                                    <span>Se asume que todos leen circulares escritas</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q2" value="2" class="accent-heritage-terracotta text-xs">
+                                    <span>Se intentan otros canales de manera informal</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q2" value="3" class="accent-heritage-terracotta text-xs">
+                                    <span>Sí, se adaptan a horarios, audios de voz u otros medios</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 3 -->
+                        <div>
+                            <p class="font-semibold text-slate-800 text-sm mb-3">3. ¿Cómo se valora la herencia cultural local (cafetera, agroambiental, indígena o campesina) en las actividades?</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q3" value="1" class="accent-heritage-terracotta text-xs" checked>
+                                    <span>Poco, prevalecen actividades del currículo estándar</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q3" value="2" class="accent-heritage-terracotta text-xs">
+                                    <span>Se conmemora en ferias escolares aisladas</span>
+                                </label>
+                                <label class="border border-slate-200 rounded-xl p-3 flex items-center gap-2 cursor-pointer hover:bg-slate-50 transition-all text-xs">
+                                    <input type="radio" name="q3" value="3" class="accent-heritage-terracotta text-xs">
+                                    <span>Es transversal mediante talleres y juegos tradicionales</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Button Calculate -->
+                        <div class="pt-4">
+                            <button onclick="calculateDiagnostic()" class="w-full bg-slate-900 hover:bg-slate-850 text-white font-bold py-3.5 rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                                <span>Calcular Diagnóstico</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Result Container (Hidden initially) -->
+                    <div id="diagnostic-result" class="hidden bg-[#FAFDF9] border-2 border-dashed border-emerald-300 p-6 rounded-2xl transition-all duration-300 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="diagnostic-icon" class="text-3xl text-emerald-600">
+                                <i class="fa-solid fa-thermometer-half"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-lg">Su Resultado: <span id="diagnostic-label" class="text-emerald-700 font-extrabold">Medio</span></h4>
+                                <p class="text-xs text-slate-500">Puntaje obtenido: <span id="diagnostic-score" class="font-bold">0</span> / 9 puntos</p>
+                            </div>
+                        </div>
+                        <p id="diagnostic-text" class="text-slate-600 text-sm leading-relaxed">
+                            ...
+                        </p>
+                        <div class="pt-2">
+                            <button onclick="resetDiagnostic()" class="text-xs text-heritage-terracotta font-bold underline flex items-center gap-1">
+                                <i class="fa-solid fa-rotate-left"></i> Volver a evaluar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: CONCLUSIONES -->
+                <div id="tab-conclusiones" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Reflexión Pedagógica</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Conclusiones</h2>
+                        </div>
+                        <i class="fa-solid fa-square-poll-vertical text-slate-300 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 font-bold shrink-0 text-sm">A</span>
+                            <div>
+                                <h4 class="font-bold text-slate-800 mb-1">Causalidad Multifactorial</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    La baja participación familiar no se debe al desinterés. Está determinada de forma directa por realidades estructurales de tipo laboral, económico y educativo.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 font-bold shrink-0 text-sm">B</span>
+                            <div>
+                                <h4 class="font-bold text-slate-800 mb-1">Interculturalidad Crítica</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Permite transformar las tensiones en oportunidades para consolidar una escuela inclusiva y humana. La comunidad debe sentirse activamente escuchada, valorada y respetada.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex gap-4 items-start">
+                            <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-700 font-bold shrink-0 text-sm">C</span>
+                            <div>
+                                <h4 class="font-bold text-slate-800 mb-1">Vínculo Transformador</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    Las estrategias de diálogo abierto (círculos de palabra) y la flexibilidad de la escuela logran fortalecer la convivencia mutua y el acompañamiento educativo, generando un mayor sentido de pertenencia territorial.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: BIBLIOGRAFIA -->
+                <div id="tab-bibliografia" class="tab-content hidden space-y-6">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                        <div>
+                            <span class="text-xs font-semibold text-heritage-terracotta uppercase tracking-wide">Referencias Académicas</span>
+                            <h2 class="font-serif text-3xl font-extrabold text-slate-900">Bibliografía</h2>
+                        </div>
+                        <i class="fa-solid fa-bookmark text-slate-300 text-4xl hidden sm:block"></i>
+                    </div>
+
+                    <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+                        <div class="flex items-start gap-4">
+                            <div class="text-unad-blue text-2xl pt-1">
+                                <i class="fa-solid fa-quote-left"></i>
+                            </div>
+                            <div class="space-y-3">
+                                <p class="text-slate-700 text-base leading-relaxed font-serif italic">
+                                    "Interculturalidad: historias, experiencias y utopías"
+                                </p>
+                                <p class="text-xs text-slate-500 font-medium">
+                                    Mondragón, A. & Monroy, F. (Coord.). (2010). Plaza y Valdés (México).
+                                </p>
+                                <div class="pt-2">
+                                    <a href="https://elibro-net.bibliotecavirtual.unad.edu.co/es/ereader/unad/38950?page=8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs text-unad-blue hover:text-unad-yellow font-bold bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-lg transition-all">
+                                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                        <span>Acceder a Biblioteca Virtual UNAD</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 text-xs py-8 px-6 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="text-center md:text-left">
+                <p class="font-semibold text-slate-300">Universidad Nacional Abierta y a Distancia - UNAD</p>
+                <p class="text-[11px] mt-1">Escuela de Ciencias de la Educación - ECEDU</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p>Licenciatura en Pedagogía Infantil</p>
+                <p class="text-[11px] mt-1">Curso: Multiculturalidad e Interculturalidad (Mayo, 2026)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // Tab switching logic
+        function switchTab(tabId) {
+            // Hide all tabs
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.add('hidden'));
+            contents.forEach(content => content.classList.remove('block'));
+
+            // Show current tab
+            const activeTab = document.getElementById('tab-' + tabId);
+            if (activeTab) {
+                activeTab.classList.remove('hidden');
+                activeTab.classList.add('block');
+            }
+
+            // Update button styles
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-unad-blue', 'text-white', 'shadow-md');
+                btn.classList.add('text-slate-400', 'hover:text-white', 'hover:bg-slate-900');
+            });
+
+            const currentBtn = document.getElementById('btn-' + tabId);
+            if (currentBtn) {
+                currentBtn.classList.remove('text-slate-400', 'hover:text-white', 'hover:bg-slate-900');
+                currentBtn.classList.add('bg-unad-blue', 'text-white', 'shadow-md');
+            }
+        }
+
+        // Toggle Context Sub-Tabs (Territory vs Actors)
+        function toggleContext(subTabId) {
+            // Hide all sub contexts
+            document.getElementById('sub-context-territory').classList.add('hidden');
+            document.getElementById('sub-context-actors').classList.add('hidden');
+
+            // Show active sub context
+            document.getElementById('sub-' + subTabId).classList.remove('hidden');
+
+            // Active button classes
+            const btns = document.querySelectorAll('.context-sub-btn');
+            btns.forEach(btn => {
+                btn.classList.remove('bg-heritage-terracotta', 'text-white');
+                btn.classList.add('text-slate-600', 'hover:bg-slate-50');
+            });
+
+            document.getElementById('btn-' + subTabId).classList.add('bg-heritage-terracotta', 'text-white');
+            document.getElementById('btn-' + subTabId).classList.remove('text-slate-600', 'hover:bg-slate-50');
+        }
+
+        // Actors details alert & visual feedback
+        function showActorAlert(actorType) {
+            const detailBox = document.getElementById('actor-detail-box');
+            const titleElement = document.getElementById('actor-title');
+            const descElement = document.getElementById('actor-desc');
+            
+            detailBox.classList.remove('hidden');
+
+            let title = "";
+            let description = "";
+
+            if (actorType === 'estudiantes') {
+                title = "Estudiantes: Impacto Emocional y Cognitivo";
+                description = "Los estudiantes son los receptores directos de la desvinculación. Al no contar con un seguimiento estructurado de tareas en casa, experimentan inseguridad ante sus docentes y pares, desmotivación hacia las actividades escolares cotidianas y un rendimiento académico vulnerable que refuerza la exclusión.";
+            } else if (actorType === 'familias') {
+                title = "Familias: Barreras Estructurales y Temores";
+                description = "El desinterés es inexistente; en su lugar, existe una brecha de tiempo y herramientas. Las extensas jornadas cafeteras de Pitalito y agrarias de Páez limitan el acompañamiento físico. Adicionalmente, padres y madres con bajo nivel de escolaridad experimentan temores e inseguridad pedagógica que los distancia voluntariamente de la escuela.";
+            } else if (actorType === 'intercultural') {
+                title = "Interculturalidad Crítica y Escuela";
+                description = "Exige un giro epistémico en la escuela. Propone dejar de ver la baja participación como una falla familiar, y empezar a diseñar estrategias que legitimen la diversidad, adapten los canales de comunicación al analfabetismo funcional y abran espacios comunitarios de escucha recíproca.";
+            }
+
+            titleElement.innerText = title;
+            descElement.innerText = description;
+            
+            // Scroll smoothly to detail box
+            detailBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Calculate Intercultural Diagnostic Tool (Quiz)
+        function calculateDiagnostic() {
+            const q1 = parseInt(document.querySelector('input[name="q1"]:checked').value);
+            const q2 = parseInt(document.querySelector('input[name="q2"]:checked').value);
+            const q3 = parseInt(document.querySelector('input[name="q3"]:checked').value);
+
+            const totalScore = q1 + q2 + q3;
+
+            const quizContainer = document.getElementById('quiz-container');
+            const resultContainer = document.getElementById('diagnostic-result');
+            const scoreLabel = document.getElementById('diagnostic-score');
+            const statusLabel = document.getElementById('diagnostic-label');
+            const textDesc = document.getElementById('diagnostic-text');
+            const iconContainer = document.getElementById('diagnostic-icon');
+
+            quizContainer.classList.add('hidden');
+            resultContainer.classList.remove('hidden');
+
+            scoreLabel.innerText = totalScore;
+
+            if (totalScore <= 4) {
+                statusLabel.innerText = "Nivel Inicial / Alerta";
+                statusLabel.className = "text-rose-600 font-extrabold";
+                iconContainer.innerHTML = '<i class="fa-solid fa-thermometer-empty text-rose-600"></i>';
+                textDesc.innerText = "La escuela aún sigue dinámicas curriculares rígidas e impermeables al contexto sociocultural de las familias. Se recomienda integrar espacios como los Círculos de Palabra, disminuir circulares formales que generen barreras y diseñar dinámicas de reconocimiento mutuo de los saberes rurales.";
+            } else if (totalScore <= 7) {
+                statusLabel.innerText = "Nivel Intermedio / En Camino";
+                statusLabel.className = "text-amber-600 font-extrabold";
+                iconContainer.innerHTML = '<i class="fa-solid fa-thermometer-half text-amber-600"></i>';
+                textDesc.innerText = "Existe una intención de articular a la comunidad y se reconocen algunas fechas importantes, pero el acompañamiento escolar sigue siendo una tensión constante. Incorporar canales flexibles (audios, encuentros adaptados a jornadas de cosecha) y juegos tradicionales permitirá potenciar la confianza de las familias.";
+            } else {
+                statusLabel.innerText = "Nivel Avanzado / Intercultural Integral";
+                statusLabel.className = "text-emerald-700 font-extrabold";
+                iconContainer.innerHTML = '<i class="fa-solid fa-thermometer-full text-emerald-600"></i>';
+                textDesc.innerText = "Su contexto se asemeja al propósito ideal de la propuesta pedagógica. Las voces comunitarias tienen valor vinculante, los saberes tradicionales forman parte de la propuesta académica diaria y las familias participan de forma flexible y activa en la formación de los estudiantes.";
+            }
+        }
+
+        // Reset Diagnostic Tool
+        function resetDiagnostic() {
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('diagnostic-result').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
